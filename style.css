@@ -1,0 +1,89 @@
+    body {
+    background:#f4f6f8;
+    font-family:Arial, sans-serif;
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    padding:40px;
+    }
+
+    .app {
+    width:90%;
+    max-width:600px;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+    text-align:center;
+    margin-bottom:20px;
+    }
+
+    .search-group {
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+    }
+
+    input {
+    flex:1;
+    padding:10px;
+    border-radius:6px;
+    border:1px solid #ccc;
+    }
+
+    button {
+    padding:10px 15px;
+    background:blue;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    }
+
+    button:hover {
+    background:darkblue;
+    }
+
+    .results {
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    }
+
+    .track {
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:10px;
+    border-radius:8px;
+    background:#f1f1f1;
+    }
+
+    .track img {
+    width:60px;
+    height:60px;
+    border-radius:6px;
+    }
+
+    .track-info {
+    flex:1;
+    }
+
+    .track-info h3 {
+    margin:0;
+    font-size:16px;
+    }
+
+    .track-info p {
+    margin:2px 0 0 0;
+    font-size:14px;
+    color:gray;
+    }
+
+    .audio-player {
+    margin-left:10px;
+}
